@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | IngresoExtra</title>
+  <meta name="description" content="Ponte en contacto con el equipo de IngresoExtra: dudas, sugerencias, correcciones o colaboraciones. Respondemos en 24-48 horas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ingresoextra.github.io/contacto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacto | IngresoExtra">
+  <meta property="og:description" content="Escríbenos: respondemos en 24-48 horas.">
+  <meta property="og:url" content="https://ingresoextra.github.io/contacto.html">
+  <meta property="og:locale" content="es_ES">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230d9488'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E€%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="IngresoExtra - Inicio">
+        <svg class="logo-euro" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logotipo de IngresoExtra">
+          <circle cx="50" cy="50" r="46" fill="#0d9488"/>
+          <circle cx="50" cy="50" r="46" fill="none" stroke="#134e4a" stroke-width="4"/>
+          <text x="50" y="68" font-size="52" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold">€</text>
+        </svg>
+        <span>Ingreso<em>Extra</em></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-nosotros.html">Sobre nosotros</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container"><h1>Contacto</h1></div>
+  </section>
+
+  <main class="page-content">
+    <div class="container">
+
+      <p>¿Tienes una duda sobre algún método, quieres proponer una corrección o contarnos tu experiencia? Escríbenos y te responderemos en un plazo de 24-48 horas laborables.</p>
+
+      <p>📧 Correo directo: <a href="mailto:xiribarper14@gmail.com"><strong>xiribarper14@gmail.com</strong></a></p>
+
+      <!-- ============================================================
+           FORMULARIO DE CONTACTO
+           Este formulario usa Formspree (gratuito). Para activarlo:
+           1. Crea una cuenta en https://formspree.io con tu correo.
+           2. Crea un formulario y copia tu ID (p. ej. "xyzabcde").
+           3. Sustituye TU_ID_FORMSPREE en el atributo action de abajo.
+           Mientras tanto, el botón abre el correo del visitante.
+           ============================================================ -->
+      <form class="contact-form" action="https://formspree.io/f/TU_ID_FORMSPREE" method="POST">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+
+        <label for="asunto">Asunto</label>
+        <input type="text" id="asunto" name="asunto" placeholder="¿Sobre qué nos escribes?" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos con detalle..." required></textarea>
+
+        <button type="submit" class="btn">Enviar mensaje</button>
+      </form>
+
+      <h2>Otras vías</h2>
+      <ul>
+        <li><strong>Correcciones y erratas:</strong> indícanos el artículo y el dato a corregir; lo revisamos en menos de una semana.</li>
+        <li><strong>Colaboraciones y prensa:</strong> usa el asunto "Colaboración" para que tu mensaje llegue antes.</li>
+        <li><strong>Privacidad:</strong> para ejercer tus derechos sobre datos personales, consulta la <a href="politica-privacidad.html">política de privacidad</a>.</li>
+      </ul>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h4>IngresoExtra</h4>
+        <p>Guías prácticas y honestas para conseguir fuentes de ingresos secundarias. Cifras reales, sin humo.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="politica-privacidad.html">Política de privacidad</a></li>
+          <li><a href="politica-cookies.html">Política de cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 IngresoExtra · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

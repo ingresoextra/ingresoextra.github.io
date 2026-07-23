@@ -1,0 +1,12 @@
+# robots.txt — IngresoExtra
+# Permite el rastreo completo del sitio a todos los buscadores
+# y al rastreador de AdSense (Mediapartners-Google).
+
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+# Sustituye el dominio por el tuyo cuando publiques la web
+Sitemap: https://ingresoextra.github.io/sitemap.xml

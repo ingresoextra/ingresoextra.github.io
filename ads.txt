@@ -1,0 +1,12 @@
+# ads.txt — OBLIGATORIO para Google AdSense
+# ------------------------------------------------------------
+# Este archivo debe estar en la RAÍZ de tu dominio:
+# https://tudominio.com/ads.txt
+#
+# INSTRUCCIONES:
+# 1. Cuando AdSense te acepte, entra en tu panel de AdSense.
+# 2. Copia tu ID de editor (empieza por "pub-").
+# 3. Sustituye pub-0000000000000000 en la línea de abajo por tu ID real.
+# 4. Borra estos comentarios si quieres (no es obligatorio).
+# ------------------------------------------------------------
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
